@@ -4,6 +4,8 @@
 
 *Note*: This is an AI-driven, Human supervised and reviewed development.
 
+![SyntyStoreSync: library grid with the sync status of each bundle](assets/screenshot.png)
+
 ---
 
 ## The Problem It Solves
